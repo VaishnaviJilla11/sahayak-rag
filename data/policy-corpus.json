@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "university-scholarship-1",
+      "source": "University Merit Scholarship Notice",
+      "section": "Eligibility",
+      "page": 1,
+      "text": "Undergraduate students with a qualifying semester percentage of at least 85 percent may apply for the merit scholarship. The applicant must have no active disciplinary action and must submit the application before the published deadline."
+    },
+    {
+      "chunk_id": "university-scholarship-2",
+      "source": "University Merit Scholarship Notice",
+      "section": "Documents",
+      "page": 2,
+      "text": "Applicants must upload an identity document, income statement, semester marksheet, and a signed declaration. Documents must be legible and submitted in PDF format."
+    },
+    {
+      "chunk_id": "telugu-support-1",
+      "source": "Student Support Policy",
+      "section": "Language Support",
+      "page": 3,
+      "text": "Students may request application help in Telugu or English. A support adviser should explain the form, verify document names, and explain the next steps without making decisions on behalf of the applicant."
+    },
+    {
+      "chunk_id": "privacy-1",
+      "source": "Student Data Handling Policy",
+      "section": "Privacy",
+      "page": 4,
+      "text": "Personal details, income statements, and identity documents must be retained only for the purpose of scholarship processing. Access should be limited to authorized staff and student files should be deleted after the documented retention period."
+    },
+    {
+      "chunk_id": "appeal-1",
+      "source": "Scholarship Appeals Policy",
+      "section": "Appeals",
+      "page": 5,
+      "text": "An applicant who receives a rejection may submit one written appeal within 15 calendar days. The appeal must identify the reason for review and include supporting evidence not available in the original application."
+    }
+  ]
+}

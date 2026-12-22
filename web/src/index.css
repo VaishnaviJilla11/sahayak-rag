@@ -1,0 +1,58 @@
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #18322a;
+  background: #edf1ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.shell { min-height: 100vh; background: radial-gradient(circle at 82% 18%, rgba(245, 182, 66, .16), transparent 24%), #edf1ec; }
+header { height: 72px; display: flex; align-items: center; justify-content: space-between; padding: 0 44px; border-bottom: 1px solid #cbd4cc; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: Arial, sans-serif; letter-spacing: 0; }
+.brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #18322a; border-radius: 50%; background: #f7f8f4; }
+.mode { font-family: Arial, sans-serif; font-size: 12px; text-transform: uppercase; color: #53675e; }
+
+.workspace { display: grid; grid-template-columns: minmax(280px, 38%) minmax(420px, 1fr); min-height: calc(100vh - 72px); }
+aside { padding: clamp(48px, 8vw, 96px); border-right: 1px solid #cbd4cc; }
+.eyebrow { margin: 0 0 20px; font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; color: #a15436; }
+h1 { max-width: 440px; margin: 0; font-size: clamp(44px, 6vw, 76px); line-height: .96; letter-spacing: 0; }
+.intro { max-width: 460px; margin: 28px 0 42px; color: #53675e; font: 16px/1.7 Arial, sans-serif; }
+.examples { display: grid; gap: 8px; }
+.examples p { margin: 0 0 6px; font-family: Arial, sans-serif; font-size: 12px; color: #53675e; }
+.examples button { width: 100%; min-height: 44px; text-align: left; border: 1px solid #cbd4cc; border-radius: 6px; background: rgba(247,248,244,.72); color: #18322a; padding: 10px 12px; font: 13px/1.35 Arial, sans-serif; }
+.examples button:hover { border-color: #18322a; background: #f7f8f4; }
+
+.answer-panel { min-width: 0; padding: clamp(32px, 6vw, 72px); }
+.answer-panel form { max-width: 780px; }
+.answer-panel label { display: block; margin-bottom: 10px; font-family: Arial, sans-serif; font-size: 12px; font-weight: 700; }
+textarea { width: 100%; resize: vertical; min-height: 128px; border: 1px solid #aebcb3; border-radius: 6px; background: #f7f8f4; color: #18322a; padding: 18px; font: 18px/1.5 Georgia, serif; }
+textarea:focus { outline: 3px solid rgba(161,84,54,.16); border-color: #a15436; }
+.submit { margin-top: 12px; min-height: 46px; border: 0; border-radius: 6px; background: #18322a; color: #fff; padding: 0 18px; font: 700 13px Arial, sans-serif; }
+.submit:disabled { opacity: .55; cursor: not-allowed; }
+.error { max-width: 780px; margin-top: 16px; border-left: 3px solid #b44c35; background: #f7eee8; padding: 14px; font-family: Arial, sans-serif; }
+.answer { max-width: 780px; margin-top: 24px; border-top: 1px solid #aebcb3; padding-top: 18px; }
+.answer-heading { display: flex; justify-content: space-between; align-items: center; font-family: Arial, sans-serif; font-size: 12px; text-transform: uppercase; }
+.answer-heading div { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.answer-heading > span { color: #53675e; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #5d8b69; }
+.answer-text { margin: 18px 0 26px; font-size: clamp(22px, 2.5vw, 34px); line-height: 1.35; }
+.citations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.citations > p { grid-column: 1/-1; margin: 0 0 2px; font-family: Arial, sans-serif; font-size: 12px; }
+.citation { min-width: 0; display: grid; gap: 5px; border: 1px solid #cbd4cc; border-radius: 6px; background: #f7f8f4; padding: 12px; font-family: Arial, sans-serif; }
+.citation span { color: #a15436; font-size: 10px; }
+.citation b { overflow-wrap: anywhere; font-size: 13px; }
+.citation small { color: #53675e; }
+
+@media (max-width: 850px) {
+  header { height: 64px; padding: 0 20px; }
+  .workspace { grid-template-columns: 1fr; }
+  aside { padding: 36px 20px 30px; border-right: 0; border-bottom: 1px solid #cbd4cc; }
+  h1 { font-size: 44px; }
+  .answer-panel { padding: 28px 20px 48px; }
+  .citations { grid-template-columns: 1fr; }
+}

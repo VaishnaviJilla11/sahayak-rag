@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What percentage is required for the merit scholarship?",
+    "expected_chunk_ids": ["university-scholarship-1"],
+    "abstain": false
+  },
+  {
+    "question": "Which documents are needed to apply?",
+    "expected_chunk_ids": ["university-scholarship-2"],
+    "abstain": false
+  },
+  {
+    "question": "How long do I have to appeal a rejection?",
+    "expected_chunk_ids": ["appeal-1"],
+    "abstain": false
+  },
+  {
+    "question": "Can someone fill the application for me?",
+    "expected_chunk_ids": ["telugu-support-1"],
+    "abstain": false
+  },
+  {
+    "question": "What is the recipe for biryani?",
+    "expected_chunk_ids": [],
+    "abstain": true
+  }
+]

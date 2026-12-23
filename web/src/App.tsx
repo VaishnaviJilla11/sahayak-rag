@@ -16,6 +16,8 @@ type Answer = {
   mode: string
 }
 
+const API = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8020'
+
 const examples = [
   'What percentage is required for the merit scholarship?',
   'Which documents are needed to apply?',
@@ -33,7 +35,7 @@ function App() {
     setLoading(true)
     setError('')
     try {
-      const response = await fetch('http://127.0.0.1:8020/ask', {
+      const response = await fetch(`${API}/ask`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ question }),
